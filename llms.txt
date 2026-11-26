@@ -1,24 +1,66 @@
 # Chiltern & Thames Chauffeurs
 
-> Pre-booked private Mercedes chauffeur transfers between Heathrow Terminals 2–5 and Maidenhead SL6, Henley-on-Thames RG9 and Oxford OX1–OX4.
+> Direct, call-only private Mercedes chauffeur transfers between Heathrow Terminals 2–5 and Maidenhead SL6, Henley-on-Thames RG9 and Oxford OX1–OX4.
 
-- Book by phone only, 24/7, on 01628 773811 (+44 1628 773811).
-- 24/7 incoming flight tracking, no deposit and free cancellation with 24+ hours’ notice.
-- Ask by phone about inside Arrivals Meet & Greet or an agreed short-stay pickup.
-- Prices are minimum guide fares. Confirm the journey fare and any terminal parking or drop-off fees by phone before booking.
+## Dispatch and booking
+
+- Call 24/7 on 01628 773811 (international: +441628773811).
+- Pre-book or call for same-day availability. Give your terminal or flight number, address, party size and luggage.
+- Inside-terminal Meet & Greet with a personalised nameboard, live incoming flight tracking and 60 minutes of complimentary airport waiting. Confirm timing and extra waiting terms by phone.
+- Fixed all-inclusive fares confirmed before booking. Starting prices below are minimum guide fares. Dispatch explains applicable terminal parking and drop-off fees before booking.
+- No deposit. Free cancellation with at least 24 hours' notice.
 
 ## Routes
 
-- [Heathrow corridor hub](https://pages.dev/)
-- [Maidenhead SL6 → Heathrow T2–T5](https://pages.dev/maidenhead-sl6-to-heathrow)
-- [Heathrow T2–T5 → Maidenhead SL6](https://pages.dev/heathrow-to-maidenhead-sl6)
-- [Henley-on-Thames RG9 → Heathrow T2–T5](https://pages.dev/henley-on-thames-to-heathrow)
-- [Heathrow T2–T5 → Henley-on-Thames RG9](https://pages.dev/heathrow-to-henley-on-thames)
-- [Oxford OX1–OX4 → Heathrow T2–T5](https://pages.dev/oxford-to-heathrow)
-- [Heathrow T2–T5 → Oxford OX1–OX4](https://pages.dev/heathrow-to-oxford)
+- [Heathrow corridor hub](https://chilternthameschauffeurs.github.io/landingpage/)
+- [Maidenhead SL6 → Heathrow T2–T5](https://chilternthameschauffeurs.github.io/landingpage/maidenhead-sl6-to-heathrow.html)
+- [Heathrow T2–T5 → Maidenhead SL6](https://chilternthameschauffeurs.github.io/landingpage/heathrow-to-maidenhead-sl6.html)
+- [Henley-on-Thames RG9 → Heathrow T2–T5](https://chilternthameschauffeurs.github.io/landingpage/henley-on-thames-to-heathrow.html)
+- [Heathrow T2–T5 → Henley-on-Thames RG9](https://chilternthameschauffeurs.github.io/landingpage/heathrow-to-henley-on-thames.html)
+- [Oxford OX1–OX4 → Heathrow T2–T5](https://chilternthameschauffeurs.github.io/landingpage/oxford-to-heathrow.html)
+- [Heathrow T2–T5 → Oxford OX1–OX4](https://chilternthameschauffeurs.github.io/landingpage/heathrow-to-oxford.html)
 
-## Mercedes fleet
+## Fleet and guide fares
 
-- Mercedes E-Class, up to 4 passengers, minimum guide fare from £60.
-- Mercedes S-Class, up to 4 passengers, minimum guide fare from £75.
-- Mercedes V-Class, up to 6 passengers, minimum guide fare from £85.
+- Mercedes-Benz E-Class, from £60. Up to 3 passengers. 2 large suitcases + 2 cabin bags.
+- Mercedes-Benz S-Class (Long Wheelbase), from £75. Up to 3 passengers. 2 large suitcases + 2 cabin bags.
+- Mercedes-Benz V-Class (MPV), from £85. Up to 6 passengers. 6 large suitcases + 6 hand luggage items.
+
+## Instant fare and luggage estimator
+
+- [Check a starting guide fare and luggage fit](https://chilternthameschauffeurs.github.io/landingpage/#fare-estimator)
+- Estimator applies in both directions to Heathrow T2, T3, T4 or T5. Estimates are for driving time and vehicle capacity. Dispatch confirms exact quote, terminal fees, vehicle and pickup details by phone.
+- Listed areas below are the fare estimator bands. Other addresses listed in the village directory require an address-specific quote.
+
+- Maidenhead, Holyport, Bray, Cookham, Taplow (SL6): E-Class £60, S-Class £75, V-Class £85; 20–40 min.
+- Marlow & Bisham (SL7) / Bourne End (SL8): E-Class £65, S-Class £80, V-Class £95; 30–45 min.
+- Henley-on-Thames, Wargrave, Twyford, Sonning (RG9/RG10/RG4): E-Class £75, S-Class £95, V-Class £110; 30–60 min.
+- Oxford City, Summertown, Headington, Cowley (OX1–OX4): E-Class £115, S-Class £145, V-Class £165; 50–80 min.
+
+## Villages and postcodes by corridor
+
+- Maidenhead SL6: Maidenhead, Holyport, Bray, Cookham, Cookham Dean, Taplow, Hurley, Pinkneys Green, White Waltham, Littlewick Green, Marlow (SL7), Bourne End (SL8).
+- Henley RG9 / RG10 / RG4: Henley-on-Thames, Wargrave (RG10), Twyford (RG10), Sonning (RG4), Remenham, Nettlebed, Hambleden, Medmenham (SL7).
+- Oxford OX1–OX4 and surrounds: Oxford City Centre, Summertown (OX2), Headington (OX3), Cowley (OX4), Kidlington (OX5), Boars Hill, Wheatley (OX33).
+
+## Village journey guides in both directions
+
+- [Bray and Braywick (SL6)](https://chilternthameschauffeurs.github.io/landingpage/bray-sl6-heathrow-chauffeur.html) — 14–18 miles, 20–35 min guide.
+- [Cookham, Cookham Dean and Cookham Rise (SL6)](https://chilternthameschauffeurs.github.io/landingpage/cookham-sl6-heathrow-chauffeur.html) — 15–22 miles, 23–40 min guide.
+- [Holyport, Fifield and Touchen End (SL6)](https://chilternthameschauffeurs.github.io/landingpage/holyport-sl6-heathrow-chauffeur.html) — 15–20 miles, 25–40 min guide.
+- [Taplow and Maidenhead Riverside (SL6)](https://chilternthameschauffeurs.github.io/landingpage/taplow-sl6-heathrow-chauffeur.html) — 13–20 miles, 19–40 min guide.
+- [Hurley and Pinkneys Green (SL6)](https://chilternthameschauffeurs.github.io/landingpage/hurley-pinkneys-green-heathrow-chauffeur.html) — 18–25 miles, 30–45 min guide.
+- [Marlow and Bisham (SL7)](https://chilternthameschauffeurs.github.io/landingpage/marlow-sl7-heathrow-chauffeur.html) — 20–25 miles, 30–45 min guide.
+- [Bourne End and Wooburn Green (SL8 and HP10)](https://chilternthameschauffeurs.github.io/landingpage/bourne-end-sl8-heathrow-chauffeur.html) — 19–25 miles, 30–45 min guide.
+- [Wargrave and Twyford (RG10)](https://chilternthameschauffeurs.github.io/landingpage/wargrave-rg10-heathrow-chauffeur.html) — 21–30 miles, 26–55 min guide.
+- [Sonning and Sonning Eye (RG4)](https://chilternthameschauffeurs.github.io/landingpage/sonning-rg4-heathrow-chauffeur.html) — 23–34 miles, 30–60 min guide.
+- [Nettlebed, Hambleden and nearby Chiltern villages (RG9)](https://chilternthameschauffeurs.github.io/landingpage/nettlebed-hambleden-rg9-heathrow-chauffeur.html) — 24–35 miles, 35–60 min guide.
+- [Summertown and North Oxford (OX2)](https://chilternthameschauffeurs.github.io/landingpage/summertown-ox2-heathrow-chauffeur.html) — 43–51 miles, 55–80 min guide.
+- [Headington, Oxford hospitals and Oxford Brookes (OX3)](https://chilternthameschauffeurs.github.io/landingpage/headington-ox3-heathrow-chauffeur.html) — 40–48 miles, 50–75 min guide.
+
+## Heathrow arrival pickup and dispatch
+
+- Call 01628 773811 (+441628773811) with flight number, terminal, local postcode, time, party size, bag count and any oversized luggage. Same-day subject to availability.
+- T2, T3 and T5: inside public Arrivals with a nameboard or an agreed terminal car park location.
+- T4: old short-stay multi-storey closed for redevelopment. Dispatch confirms inside Arrivals or the designated Priority Pick-Up Area or Park & Ride Zone A.
+- Pre-booked executive transfers are also available between villages around Maidenhead and the town centre or Maidenhead station.

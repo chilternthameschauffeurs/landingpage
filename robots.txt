@@ -1,22 +1,11 @@
+# Serve this file at the public hostname root for crawler discovery.
 User-agent: *
-Allow: /
-
 User-agent: Googlebot
-Allow: /
-
 User-agent: Bingbot
-Allow: /
-
 User-agent: OAI-SearchBot
-Allow: /
-
 User-agent: ChatGPT-User
-Allow: /
-
 User-agent: PerplexityBot
-Allow: /
-
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://pages.dev/sitemap.xml
+Sitemap: https://chilternthameschauffeurs.github.io/landingpage/sitemap.xml
