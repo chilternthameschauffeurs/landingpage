@@ -1,4 +1,4 @@
-# Serve this file at the public hostname root for crawler discovery.
+# The protocol reads /robots.txt at the hostname root.
 User-agent: *
 User-agent: Googlebot
 User-agent: Bingbot
